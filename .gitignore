@@ -40,8 +40,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# large media files (host on CDN before deploying)
+# large media files (hosted on Cloudinary)
 /public/hero-section-1.mp4
-/public/gallery/
-/public/brochure/
+
+# raw source assets (processed copies live in /public)
 /app/assets/
