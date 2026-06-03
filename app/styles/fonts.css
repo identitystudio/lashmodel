@@ -1,0 +1,15 @@
+/*
+  Font CSS custom properties are injected by next/font/google in layout.tsx:
+    --font-inter            → Inter (body, navigation, descriptions)
+    --font-instrument-serif → Instrument Serif (headings, logo, display text)
+
+  Use these variables anywhere you need explicit font-family overrides.
+*/
+
+.font-display {
+  font-family: var(--font-instrument-serif), Georgia, "Times New Roman", serif;
+}
+
+.font-body {
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
